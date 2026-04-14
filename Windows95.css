@@ -1,0 +1,119 @@
+@import url('https://fonts.cdnfonts.com/css/w95fa');
+
+body::-webkit-scrollbar {display: none;}
+
+
+
+/* Windows 95 off screen */
+
+
+* {cursor: url("Win95\ cursors/Windows\ 95\ cursor\ default.png"), auto;}
+body {background-color:black;}
+#safetxt {color: #c94908; font-family: "W95FA", sans-serif; cursor: url("Win95\ cursors/Windows\ 95\ cursor\ text.png"), text;}
+#startupBtn {background-color: black; color: white; position: absolute; top: 100px;
+             cursor: url("Win95\ cursors/Windows\ 95\ cursor\ pointer.png"), pointer;}
+#startupTxt {color: rgba(255, 255, 255, 0.733); font-family: "W95FA", sans-serif; display: none;}
+
+
+
+/* Windows 95 startup screen */
+
+
+
+#startupbackground {position: absolute; width: 100%; height: 104%; left: 0px; top: -20px;
+                    cursor: url("Win95\ cursors/Windows\ 95\ cursor\ wait.png"), wait; display: none;}
+
+
+
+/* Windows 95 home screen */
+
+
+
+#wallpaper {position: absolute; width: 100%; height: 100%; left: 0px; top: 0px; display: none;}
+#taskbar {position: relative; width: 100%; height: 6.3vh; left: -2px; top: 92vh;
+          display: none;}
+
+#startBtn {position: absolute; width: 120px; height: 40px; left: 7px; top: 50%; transform: translateY(-45%);}
+
+#startBtn2 {position: absolute; width: 120px; height: 40px; left: 7px; top: 50%; transform: translateY(-45%);
+            display: none;}
+
+#criticBattery {width: 20px; left: 90%; top: 50%; transform: translateY(-50%); position: absolute;}
+
+#clock {color: black; position: absolute; top: 20%; left: 93%; transform: translateY(-98%);
+        font-family: "W95FA", sans-serif; font-size: 2em;}
+
+
+#shutBtnItems {position: relative; width: 302px; height: 48px; top: 78vh;}
+#shutBtn {position: absolute; width: 302px; height: 48px; left: 0px; top: 0px; background-color: #D7D0EE;
+          z-index: 2; display: none;}
+#shutBtn:hover {background-color: #0B00D9;}
+#shutBtnTxt {position: absolute; z-index: 2;}
+#shutBtnTxt:hover {filter: invert(100%);}
+#computerImg {position: absolute; top: 50%; transform: translateY(-50%); left: 20px; display: none;}
+
+
+
+/* Battery information window items */
+
+
+
+#winBatteryInfo {position: fixed; top: 35%; left: 36%;}
+#winBatteryInfoBackground {left: 35%; top: 35%; position: absolute; display: none;}
+#criticBattery2 {left: 30px; top: 45px; position: absolute; display: none;}
+#winBatteryTitleTxt {left: 11px; top: -16px; font-family: "W95FA", sans-serif; color: white; position: absolute;
+                     display: none;}
+#winBatteryInfoTxt {left: 140px; top: 40px; width: 150px; font-family: "W95FA", sans-serif; position: absolute; display: none;}
+#batteryInfoBtnRow {position: absolute; width: 200px; height: 30px; top: 140px; left: 100px;
+                    align-items: center; justify-content: center; display: none;}
+
+
+
+/* Shutdown window items */
+
+
+
+.window-container {position: relative; display: none; width: 702px; height: 337px; left: 24.5%; top: 5vw;}
+
+.shutWindowTitleBar {position: absolute; width: 682px; height: 16px; left: 11px;top: 9px;}
+    
+#shutWindowTitle {position: absolute; display: flex; color: white; font-family: "W95FA", sans-serif;
+                  z-index: 1; left: 6px; top: -21px;}
+
+.shutChoices {position: absolute; width: 300px; height: 170px; left: 80px; top: 50px;}
+
+#shutChoice {position: absolute; display: flex; z-index: 2; left: 30px; top: 20px;}
+
+#shutChoice2 {position: absolute; display: flex; z-index: 2; left: 30px; top: 50px;}
+
+#shutChoiceLabel {position: absolute; display: flex; z-index: 2; left: 60px; top: 20px;
+                  font-family: "W95FA", sans-serif;}
+
+#shutChoiceLabel2 {position: absolute; display: flex; z-index: 2; left: 60px; top: 50px;
+                   font-family: "W95FA", sans-serif;}
+
+    .button-row {position: absolute; width: 630px; height: 37px; z-index: 2; left: 35px; top: 265px;}
+
+
+
+/* Reusable buttons */
+
+
+
+#yesBtn {position: absolute; background-image: url("Win95\ reusable\ buttons/Win95\ yes\ button.png");
+         width: 195px; height: 37px; display: none;}
+#noBtn {position: absolute; background-image: url("Win95\ reusable\ buttons/Win95\ no\ button.png"); width: 195px;
+        height: 37px; display: none;}
+#closeBtn {position: absolute; background-image: url("Win95\ reusable\ buttons/Win95\ close\ button.png");
+           width: 27px; height: 19px; display: none;}
+#okBtn {background-image: url("Win95\ reusable\ buttons/Win95\ ok\ button.png"); width: 130px; height: 23px;
+        position: absolute; display: none;}
+
+
+
+/* Windows 95 shutdown screen */
+
+
+
+#shutbackground {position: absolute; width: 100%; height: 104%; left: 0px; top: -20px;
+                 cursor: url("Win95\ cursors/Windows\ 95\ cursor\ wait.png"), wait; display: none;}

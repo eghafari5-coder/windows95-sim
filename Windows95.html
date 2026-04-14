@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <link rel="stylesheet" href="Windows95.css">
+        <link rel="icon" href="Win95.ico">
+
+        <title>Windows 95</title>
+    </head>
+
+    <body>
+
+
+        <!-- Off-screen items -->
+
+        <div class="Off-screen">
+            <h1 id="safetxt">It's now safe to turn off your computer</h1>
+            <button id="startupBtn">Startup</button>
+        </div>
+        
+        <h3 id="startupTxt">Starting Windows...</h3>
+
+
+        <!-- Startup screen items -->
+
+
+        <img id="startupbackground" src="Win95 background.jpeg">
+
+        
+        <!-- Home-screen items -->
+
+
+        <div class="Home-screen-setup">
+            <img id="wallpaper" src="Win95 wallpaper & items/Win95 wallpaper.png">
+            <div id="taskbar">
+                <img id="startBtn" src="Win95 wallpaper & items/Windows 95 start button.png">
+                <img id="startBtn2" src="Win95 wallpaper & items/Windows 95 start button2.png">
+                <img id="criticBattery" src="Win95 battery icons/Win95 critical battery icon.png">
+                <p id="clock"><span id="hrs">00</span>:<span id="min">00</span></p>
+            </div>    
+        </div>
+
+
+
+        <div class="Home-screen-items">
+            <div id="winBatteryInfo">
+                <img id="winBatteryInfoBackground" src="Win95 battery info window & items/Win95 battery info window.png">
+                <img id="criticBattery2" src="Win95 battery info window & items/Win95 critical battery icon2.png">
+                <h3 id="winBatteryTitleTxt">Battery</h3>
+                <p id="winBatteryInfoTxt">No battery is detected</p>
+                <div id="batteryInfoBtnRow">
+                </div>
+            </div>
+
+
+            <div id="shutBtnItems">
+                <div id="shutBtn">
+                    <img id="shutBtnTxt" src="Win95 wallpaper & items/Win95 shutdown button text.png">
+                    <img id="computerImg" src="Win95 wallpaper & items/Win95 computer image.png">
+                </div> 
+            </div>
+
+
+
+            <!-- Shutdown Window -->
+
+
+
+            <div class="window-container">
+                <div class="shutWindowTitleBar">
+                    <h3 id="shutWindowTitle">Shut Down Windows</h3>
+                </div>
+                <img id="shutdownWindowBackground" src="Win95 shutdown window & items/Win95 shutdown window.png">
+                <div class="shutChoices">
+                    <label for="shutChoice" id="shutChoiceLabel"><u>S</u>hut down the computer</label>
+                    <input type="radio" id="shutChoice" name="Shutdown">
+                    <label for="shutChoice2" id="shutChoiceLabel2">Restart the computer</label>
+                    <input type="radio" id="shutChoice2" name="Shutdown">
+                </div>
+            
+                <div class="button-row">
+                </div>
+            </div>
+        </div>
+
+
+        
+
+
+        <!-- Windows 95 audios -->
+        
+
+        <audio id="startupAudio" src="Win95 sound effects/Windows 95 startup sound.m4a"></audio>
+        <audio id="errorAudio" src="Win95 sound effects/Windows 95 chord sound.m4a"></audio>
+        <audio id="dingAudio" src="Win95 sound effects/Windows 95 ding sound.m4a"></audio>
+        <audio id="shutAudio" src="Win95 sound effects/Windows 95 shutdown sound.m4a"></audio>
+
+
+
+        <!-- Reusable buttons -->
+
+        <div class="reusable-buttons">
+            <button id="okBtn"></button>
+            <button id="yesBtn"></button>
+            <button id="noBtn"></button>
+            <button id="closeBtn"></button>
+        </div>
+            
+
+        
+        <!-- Shutdown screen items -->
+
+
+            <img id="shutbackground" src="Win95 background2.png">
+
+
+        <script src="Windows95.js">
+        </script>
+    </body>
+</html>
